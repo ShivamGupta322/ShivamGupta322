@@ -1,10 +1,15 @@
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7957D5,100:F7C948&height=200&section=header&text=Shivam%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Systems%20%E2%80%A2%20Cloud&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+</p>
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&duration=3500&pause=800&color=F7C948&center=true&vCenter=true&width=650&lines=Hey!+I'm+Shivam+Gupta+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Systems+%2B+Web+%2B+Cloud+%E2%9A%A1;Building+Scalable+Things+%F0%9F%8C%90)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=F7C948&center=true&vCenter=true&width=600&lines=Hey!+I'm+Shivam+Gupta+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%9A%80;Erlang+%2B+C%2B%2B+%2B+TypeScript+%E2%9A%A1;Building+Scalable+Distributed+Systems+%F0%9F%8C%90)](https://git.io/typing-svg)
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
-
-<img src="https://komarev.com/ghpvc/?username=ShivamGupta322&label=Profile+Views&color=F7C948&style=flat-square"/>
+<a href="mailto:guptashivamsg02@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/ShivamGupta322"><img src="https://img.shields.io/github/followers/ShivamGupta322?label=Followers&style=for-the-badge&logo=github&color=7957D5&labelColor=0D1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=ShivamGupta322&label=Profile+Views&color=F7C948&style=for-the-badge&labelColor=0D1117"/>
 
 </div>
 
@@ -12,15 +17,17 @@
 
 ## ⚡ About Me
 
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
+
 ```cpp
 class Shivam {
   string role     = "Full Stack Developer";
   string location = "India 🇮🇳";
-  
+
   vector<string> stack = {
-    "C++", "TypeScript", "JavaScript", "Erlang",
-    "React", "React Native", "Next.js", "Node.js",
-    "Kafka", "AWS", "Firebase", "PostgreSQL", "MongoDB"
+    "C++", "TypeScript", "Erlang",
+    "React", "React Native", "Next.js",
+    "Node.js", "Kafka", "AWS", "PostgreSQL"
   };
 
   string currentlyBuilding = "Scalable distributed systems";
@@ -28,77 +35,71 @@ class Shivam {
 };
 ```
 
----
+- 🔭 Building backends that scale with **Erlang/OTP**, **Kafka** and **Node.js**
+- 📱 Shipping web and mobile apps with **React**, **Next.js** and **React Native**
+- 📫 Reach me at **guptashivamsg02@gmail.com**
 
-## 🛠 Tech Stack
-
-**Languages**
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
-![Erlang](https://img.shields.io/badge/Erlang-%23A90533.svg?style=flat-square&logo=erlang&logoColor=white)
-
-**Frontend & Mobile**
-![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-%2361DAFB.svg?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
-
-**Backend & Messaging**
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Express](https://img.shields.io/badge/Express-%23404d59.svg?style=flat-square&logo=express)
-
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-
-**Databases & BaaS**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**Tools & IDEs**
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-CC785C?style=flat-square&logo=anthropic&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-8A2BE2?style=flat-square&logo=python&logoColor=white)
+<br clear="right"/>
 
 ---
 
-## 📊 Stats
+## 🛠️ Tech Stack
 
 <div align="center">
 
-![Lang](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shivamgupta322&theme=2077)
-&nbsp;
-![Stats](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivamgupta322&theme=2077)
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,ts,js&theme=dark" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/erlang/erlang-original.svg" width="48" height="48" />
 
-<br/>
+**Frontend & Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=ShivamGupta322&theme=tokyonight&hide_border=false&border=7957d5&background=0D1117&ring=C792EA&fire=F7C948&currStreakLabel=F7C948)
+**Backend & Messaging**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,kafka&theme=dark" />
+
+**Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,netlify,ubuntu&theme=dark" />
+
+**Databases & BaaS**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase&theme=dark" />
+
+**Tools & AI**<br/>
+<img src="https://skillicons.dev/icons?i=vscode,postman,npm&theme=dark" /><br/><br/>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/GSAP-0D1117?style=for-the-badge&logo=greensock&logoColor=88CE02"/>
+<img src="https://img.shields.io/badge/Claude_Code-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Antigravity-8A2BE2?style=for-the-badge&logo=google&logoColor=white"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+|:--|:--|:--|
+| 💬 [**Chat-Karo**](https://github.com/ShivamGupta322/Chat-Karo) | Chat application | TypeScript |
+| 🩺 [**PhysioCare**](https://github.com/ShivamGupta322/PhysioCare) | Book and manage physiotherapy consultations online | Web |
+| 🛒 [**Grocery-FullStack**](https://github.com/ShivamGupta322/Grocery-FullStack) | Full-stack grocery store with Stripe payments | MERN · Vite · Stripe |
+| 📱 [**E-Commerce-Mobile-App**](https://github.com/ShivamGupta322/E-Commerce-Mobile-App) | Cross-platform shopping app | React Native |
+| 📦 [**Order-Management**](https://github.com/ShivamGupta322/Order-Management) | Order management service | Erlang |
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-![Trophies](https://github-trophies.vercel.app/?username=ShivamGupta322&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&column=7)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ShivamGupta322&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ShivamGupta322&theme=tokyonight" height="165"/>
+
+<img src="https://streak-stats.demolab.com/?user=ShivamGupta322&theme=tokyonight&hide_border=true&background=0D1117&ring=7957D5&fire=F7C948&currStreakLabel=F7C948" width="70%"/>
+
 
 </div>
 
 ---
-
 
 ## 🐍 Contribution Snake
 
@@ -114,8 +115,8 @@ class Shivam {
 
 <div align="center">
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-**Drop a ⭐ on anything you like!** &nbsp; [![Follow](https://img.shields.io/github/followers/ShivamGupta322?label=Follow&style=social)](https://github.com/ShivamGupta322)
+**Drop a ⭐ on anything you like — thanks for stopping by!**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7C948,50:7957D5,100:0D1117&height=120&section=footer" width="100%"/>
